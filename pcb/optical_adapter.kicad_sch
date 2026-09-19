@@ -993,203 +993,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Bridged"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SolderJumper_2_Bridged"
-				(at 0 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Bridged*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "SolderJumper_2_Bridged_0_1"
-				(rectangle
-					(start -0.508 0.508)
-					(end 0.508 -0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Bridged_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "LED_2"
 			(pin_numbers
 				(hide yes)
@@ -2422,12 +2225,6 @@
 		(uuid "0be752bc-1cd9-4d53-9a04-e35525a18f03")
 	)
 	(junction
-		(at 91.44 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1a292ced-b1c3-4ace-94e2-d9345ed0b12c")
-	)
-	(junction
 		(at 35.56 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2440,16 +2237,22 @@
 		(uuid "3e8adf55-ffef-4105-abf5-84980fcc0921")
 	)
 	(junction
-		(at 54.61 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8358e3be-e73f-476e-b4d8-b1216b2894a5")
-	)
-	(junction
 		(at 49.53 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b362eb1b-ebc1-405a-b6e7-d052209912f7")
+	)
+	(junction
+		(at 54.61 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9f40a94-54a8-47d4-9b81-e1224520158b")
+	)
+	(junction
+		(at 66.04 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de643f78-596f-48ed-b1be-a01850cc5dd7")
 	)
 	(junction
 		(at 66.04 123.19)
@@ -2458,16 +2261,16 @@
 		(uuid "e0d6b5dc-73e3-40d6-b22e-9da53df5f309")
 	)
 	(junction
+		(at 95.25 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e49fa97f-962f-44a6-b01e-35c75be78a69")
+	)
+	(junction
 		(at 21.59 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7346795-891b-4a39-bd0e-b181148ba724")
-	)
-	(junction
-		(at 66.04 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ff799040-e271-4c29-8451-dce55c6fc02d")
 	)
 	(no_connect
 		(at 93.98 35.56)
@@ -2529,16 +2332,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 96.52) (xy 76.2 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1563bcd9-8240-410c-be3e-dbf837ef8386")
-	)
-	(wire
-		(pts
 			(xy 35.56 60.96) (xy 35.56 59.69)
 		)
 		(stroke
@@ -2556,6 +2349,26 @@
 			(type default)
 		)
 		(uuid "19fa1e1e-b9a4-4f1c-a496-22f76300c9e5")
+	)
+	(wire
+		(pts
+			(xy 66.04 116.84) (xy 66.04 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b8588c6-77ad-45e9-90f5-b7784d9d7484")
+	)
+	(wire
+		(pts
+			(xy 76.2 104.14) (xy 54.61 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2800bc7b-5404-42f1-a602-df570219df3d")
 	)
 	(wire
 		(pts
@@ -2579,23 +2392,13 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 86.36) (xy 66.04 96.52)
+			(xy 95.25 90.17) (xy 102.87 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "342415f8-b3bb-409f-b412-46854d19745a")
-	)
-	(wire
-		(pts
-			(xy 66.04 123.19) (xy 91.44 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "345db394-5c1c-4ea4-89f5-b4fd946965c3")
+		(uuid "36012c27-ceda-496d-82e9-458b0efa3ff1")
 	)
 	(wire
 		(pts
@@ -2606,6 +2409,16 @@
 			(type default)
 		)
 		(uuid "366ef142-1f41-43e1-93b6-70cf6715d7db")
+	)
+	(wire
+		(pts
+			(xy 95.25 114.3) (xy 95.25 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aa616c9-c900-4c8a-8396-5f11be724bd3")
 	)
 	(wire
 		(pts
@@ -2626,6 +2439,26 @@
 			(type default)
 		)
 		(uuid "410eae60-798a-4625-a466-4c80bddefa75")
+	)
+	(wire
+		(pts
+			(xy 66.04 96.52) (xy 66.04 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44a746b6-2f39-450d-8354-9440deb799b5")
+	)
+	(wire
+		(pts
+			(xy 66.04 73.66) (xy 66.04 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46eb0cb9-785c-4a79-9c31-207ed0656953")
 	)
 	(wire
 		(pts
@@ -2659,23 +2492,13 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 114.3) (xy 66.04 123.19)
+			(xy 95.25 90.17) (xy 95.25 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6359ae07-39e4-42ff-8b16-2b945b2e6115")
-	)
-	(wire
-		(pts
-			(xy 76.2 107.95) (xy 76.2 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66d411e2-ce77-4727-82a0-fabfdeaae4b8")
+		(uuid "6207cd67-9915-496e-852f-e5de75571db6")
 	)
 	(wire
 		(pts
@@ -2689,7 +2512,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 73.66) (xy 91.44 73.66)
+			(xy 66.04 73.66) (xy 95.25 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2729,53 +2552,13 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 86.36) (xy 91.44 96.52)
+			(xy 95.25 86.36) (xy 95.25 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7c738de1-ad4b-4146-811a-476d5f78bbdc")
-	)
-	(wire
-		(pts
-			(xy 63.5 96.52) (xy 66.04 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e6812a7-4e92-4778-99b4-dc6f5aa6a2c0")
-	)
-	(wire
-		(pts
-			(xy 66.04 73.66) (xy 66.04 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fbb3419-34bf-4d1f-8f81-1083f209e982")
-	)
-	(wire
-		(pts
-			(xy 91.44 96.52) (xy 104.14 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "800967af-825e-436f-95c7-efd472014618")
-	)
-	(wire
-		(pts
-			(xy 91.44 113.03) (xy 91.44 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f33fe51-f943-4f49-9f4f-d0e6901584fa")
 	)
 	(wire
 		(pts
@@ -2786,16 +2569,6 @@
 			(type default)
 		)
 		(uuid "92e6c0c4-7fe2-4d6a-8f62-2185294e55ca")
-	)
-	(wire
-		(pts
-			(xy 66.04 96.52) (xy 66.04 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93d64444-ed10-42ed-85d9-75509f596fb1")
 	)
 	(wire
 		(pts
@@ -2829,7 +2602,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 96.52) (xy 54.61 96.52)
+			(xy 31.75 104.14) (xy 54.61 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2849,13 +2622,13 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 96.52) (xy 91.44 102.87)
+			(xy 78.74 96.52) (xy 87.63 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9ac25bdd-502a-4255-959b-95a48629e480")
+		(uuid "a28f624e-8a49-4447-90dc-7f2e2c768c74")
 	)
 	(wire
 		(pts
@@ -2889,6 +2662,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 87.63) (xy 66.04 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8d6f9e5-7b02-4af7-b96d-5296f8a0f118")
+	)
+	(wire
+		(pts
 			(xy 31.75 20.32) (xy 31.75 22.86)
 		)
 		(stroke
@@ -2919,6 +2702,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 109.22) (xy 87.63 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9a456e1-6fc7-4d26-a9d4-9f83c496a540")
+	)
+	(wire
+		(pts
 			(xy 59.69 49.53) (xy 59.69 50.8)
 		)
 		(stroke
@@ -2929,7 +2722,27 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 78.74) (xy 91.44 73.66)
+			(xy 76.2 109.22) (xy 76.2 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd03214a-1947-44fa-934a-f408a96ca66d")
+	)
+	(wire
+		(pts
+			(xy 95.25 101.6) (xy 95.25 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0dd92a9-3c5f-4e7a-9a90-a663115e879b")
+	)
+	(wire
+		(pts
+			(xy 95.25 78.74) (xy 95.25 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2946,26 +2759,6 @@
 			(type default)
 		)
 		(uuid "d04e6015-c947-45b5-83f4-8b6255de278c")
-	)
-	(wire
-		(pts
-			(xy 54.61 92.71) (xy 54.61 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d906f15d-55ed-43ed-84e9-6122a05f4d55")
-	)
-	(wire
-		(pts
-			(xy 54.61 96.52) (xy 55.88 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d924f20b-75e4-4ddd-b27b-0cd92e719eed")
 	)
 	(wire
 		(pts
@@ -2989,13 +2782,13 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 107.95) (xy 76.2 107.95)
+			(xy 66.04 123.19) (xy 95.25 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ea25f244-4c0b-4fb5-a2a9-8a2b5d29db37")
+		(uuid "eb093c0c-7772-4f79-ba6b-54a39da0a53a")
 	)
 	(wire
 		(pts
@@ -3009,6 +2802,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 92.71) (xy 54.61 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0e618c4-4afd-4b1a-b547-f0faf42f3a9d")
+	)
+	(wire
+		(pts
 			(xy 91.44 27.94) (xy 91.44 35.56)
 		)
 		(stroke
@@ -3019,7 +2822,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 96.52) (xy 76.2 96.52)
+			(xy 66.04 96.52) (xy 71.12 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3048,7 +2851,7 @@
 		(uuid "fdad48ea-50f0-4104-919b-d4a591fef929")
 	)
 	(label "RX"
-		(at 104.14 96.52 0)
+		(at 102.87 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3068,7 +2871,7 @@
 		(uuid "be5f1e61-1765-4fd2-be02-e82965a5d99d")
 	)
 	(label "TX"
-		(at 49.53 96.52 0)
+		(at 31.75 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3145,7 +2948,7 @@
 			(uuid "30f9936d-7ad9-437d-b5b5-4597a676ce46")
 		)
 		(instances
-			(project ""
+			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "#PWR07")
 					(unit 1)
@@ -3318,7 +3121,7 @@
 			(uuid "d29deea9-aa26-4d0e-a276-bb32ec2cbdda")
 		)
 		(instances
-			(project ""
+			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "J1")
 					(unit 1)
@@ -3328,7 +3131,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:BC847")
-		(at 88.9 107.95 0)
+		(at 92.71 96.52 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3337,7 +3140,7 @@
 		(fields_autoplaced yes)
 		(uuid "348fcaa6-7e89-4728-b666-02b45d132a7c")
 		(property "Reference" "Q2"
-			(at 93.98 106.6799 0)
+			(at 97.79 95.2499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3346,7 +3149,7 @@
 			)
 		)
 		(property "Value" "BC847"
-			(at 93.98 109.2199 0)
+			(at 97.79 97.7899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3355,7 +3158,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 93.98 109.855 0)
+			(at 97.79 98.425 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3366,7 +3169,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657"
-			(at 88.9 107.95 0)
+			(at 92.71 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3376,7 +3179,7 @@
 			)
 		)
 		(property "Description" "0.1A Ic, 45V Vce, NPN Transistor, SOT-23"
-			(at 88.9 107.95 0)
+			(at 92.71 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3385,7 +3188,7 @@
 			)
 		)
 		(property "MFRNO" "BC847CLT1G"
-			(at 88.9 107.95 0)
+			(at 92.71 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3394,7 +3197,7 @@
 			)
 		)
 		(property "MOUSERNO" "863-BC847CLT1G "
-			(at 88.9 107.95 0)
+			(at 92.71 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3403,7 +3206,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 88.9 107.95 0)
+			(at 92.71 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3412,7 +3215,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 88.9 107.95 0)
+			(at 92.71 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3421,7 +3224,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 88.9 107.95 0)
+			(at 92.71 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3579,8 +3382,129 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_BJT:BC847")
+		(at 92.71 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "40891094-34a0-4e8d-8e2c-8ac3fe58c0bd")
+		(property "Reference" "Q1"
+			(at 97.79 107.9499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC847"
+			(at 97.79 110.4899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 97.79 111.125 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657"
+			(at 92.71 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "0.1A Ic, 45V Vce, NPN Transistor, SOT-23"
+			(at 92.71 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFRNO" "BC847CLT1G"
+			(at 92.71 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MOUSERNO" "863-BC847CLT1G "
+			(at 92.71 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 92.71 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 92.71 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
+			(at 92.71 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "915685c8-1424-4d64-895c-31d6492769d2")
+		)
+		(pin "2"
+			(uuid "83fd730b-93ea-4399-8299-6aaf3f6a93d8")
+		)
+		(pin "3"
+			(uuid "3059152b-d7ea-4433-b465-08c878e8e8f9")
+		)
+		(instances
+			(project "optical_adapter"
+				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Q_Photo_NPN")
-		(at 63.5 109.22 0)
+		(at 63.5 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3588,7 +3512,7 @@
 		(dnp no)
 		(uuid "543f4b78-6d36-4f5c-8bb0-56838be9f24f")
 		(property "Reference" "Q4"
-			(at 67.564 106.68 0)
+			(at 67.564 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3597,7 +3521,7 @@
 			)
 		)
 		(property "Value" "Q_Photo_NPN"
-			(at 68.58 109.7406 0)
+			(at 68.58 83.0706 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3607,7 +3531,7 @@
 			)
 		)
 		(property "Footprint" "footprints:kingbright_heli_r"
-			(at 68.58 106.68 0)
+			(at 68.58 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3616,7 +3540,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APTR3216P3BT.pdf"
-			(at 63.5 109.22 0)
+			(at 63.5 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3625,7 +3549,7 @@
 			)
 		)
 		(property "Description" "NPN phototransistor, collector/emitter"
-			(at 63.5 109.22 0)
+			(at 63.5 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3634,7 +3558,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 63.5 109.22 0)
+			(at 63.5 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3643,7 +3567,7 @@
 			)
 		)
 		(property "MFRNO" "APTR3216P3BT"
-			(at 63.5 109.22 0)
+			(at 63.5 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3652,7 +3576,7 @@
 			)
 		)
 		(property "MOUSERNO" "604-APTR3216P3BT"
-			(at 63.5 109.22 0)
+			(at 63.5 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3667,7 +3591,7 @@
 			(uuid "7baca776-8713-4093-b580-0aadc4ab86b6")
 		)
 		(instances
-			(project ""
+			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "Q4")
 					(unit 1)
@@ -3763,7 +3687,7 @@
 			(uuid "bbb4b69a-2dd6-4ba6-afee-67762459fffa")
 		)
 		(instances
-			(project ""
+			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "C1")
 					(unit 1)
@@ -3992,7 +3916,7 @@
 			(uuid "40308af2-b893-46e4-9934-417f25955f3f")
 		)
 		(instances
-			(project ""
+			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "#PWR012")
 					(unit 1)
@@ -4146,7 +4070,7 @@
 			(uuid "ec991e40-bbab-4c88-909a-48d604fe6a0b")
 		)
 		(instances
-			(project ""
+			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "U1")
 					(unit 1)
@@ -4156,7 +4080,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 76.2 102.87 0)
+		(at 74.93 96.52 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4164,15 +4088,15 @@
 		(dnp no)
 		(uuid "97e1ab5d-8f5c-4e0c-aba0-283ed8c5e1de")
 		(property "Reference" "R4"
-			(at 80.518 102.616 90)
+			(at 74.676 92.202 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "1k"
-			(at 78.486 102.616 90)
+		(property "Value" "47K"
+			(at 74.676 94.234 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4180,7 +4104,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 74.422 102.87 90)
+			(at 74.93 98.298 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4189,7 +4113,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/doc?20035"
-			(at 76.2 102.87 0)
+			(at 74.93 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4198,7 +4122,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 76.2 102.87 0)
+			(at 74.93 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4207,7 +4131,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 76.2 102.87 0)
+			(at 74.93 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4215,8 +4139,8 @@
 				(hide yes)
 			)
 		)
-		(property "MFRNO" "CRCW120615K0JNEA"
-			(at 76.2 102.87 0)
+		(property "MFRNO" "CRCW120647K0JNEA"
+			(at 74.93 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4224,8 +4148,8 @@
 				(hide yes)
 			)
 		)
-		(property "MOUSERNO" "71-CRCW1206J-15K-E3 "
-			(at 76.2 102.87 0)
+		(property "MOUSERNO" "71-CRCW1206J-47K-E3 "
+			(at 74.93 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4243,83 +4167,6 @@
 			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 59.69 96.52 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "a615d722-2f86-4918-b402-281f9ef1cada")
-		(property "Reference" "JP1"
-			(at 59.69 94.488 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SolderJumper_2_Bridged"
-			(at 59.69 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 59.69 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 59.69 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 59.69 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 59.69 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "3d8a7999-e67c-4876-afad-4124548c7f8f")
-		)
-		(pin "1"
-			(uuid "812683df-85a9-44f9-a214-62b1bd8f3c27")
-		)
-		(instances
-			(project ""
-				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
-					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -4344,7 +4191,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10"
+		(property "Value" "100"
 			(at 62.23 55.8799 0)
 			(effects
 				(font
@@ -4389,7 +4236,7 @@
 				(hide yes)
 			)
 		)
-		(property "MFRNO" " CRCW120610R0JNEA"
+		(property "MFRNO" "CRCW1206100RJNEA"
 			(at 59.69 54.61 0)
 			(effects
 				(font
@@ -4398,7 +4245,7 @@
 				(hide yes)
 			)
 		)
-		(property "MOUSERNO" "71-CRCW1206J-10-E3"
+		(property "MOUSERNO" "71-CRCW1206J-100-E3"
 			(at 59.69 54.61 0)
 			(effects
 				(font
@@ -4511,7 +4358,7 @@
 			(uuid "525a2a2f-db94-4e57-89f2-26f2b15d3d8a")
 		)
 		(instances
-			(project ""
+			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "R1")
 					(unit 1)
@@ -4538,7 +4385,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "39k"
+		(property "Value" "1.5K"
 			(at 57.15 90.1699 0)
 			(effects
 				(font
@@ -4583,7 +4430,7 @@
 				(hide yes)
 			)
 		)
-		(property "MFRNO" "CRCW120639K0JNEA "
+		(property "MFRNO" "CRCW12061K50JNEA"
 			(at 54.61 88.9 0)
 			(effects
 				(font
@@ -4592,7 +4439,7 @@
 				(hide yes)
 			)
 		)
-		(property "MOUSERNO" "71-CRCW1206J-39K-E3 "
+		(property "MOUSERNO" "71-CRCW1206J-1.5K-E3"
 			(at 54.61 88.9 0)
 			(effects
 				(font
@@ -4715,7 +4562,7 @@
 			(uuid "127ee2a9-ef83-4c9d-b16c-e9b3d8e2f579")
 		)
 		(instances
-			(project ""
+			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "D2")
 					(unit 1)
@@ -4836,7 +4683,7 @@
 			(uuid "9253d68d-fb94-47ae-ab62-1fffb19a4be9")
 		)
 		(instances
-			(project ""
+			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "Q3")
 					(unit 1)
@@ -4846,7 +4693,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 66.04 82.55 0)
+		(at 66.04 113.03 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4855,7 +4702,7 @@
 		(fields_autoplaced yes)
 		(uuid "c63f64c6-35f0-4360-beb4-e381c8ce8cd0")
 		(property "Reference" "R2"
-			(at 68.58 81.2799 0)
+			(at 68.58 111.7599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4863,8 +4710,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "15k"
-			(at 68.58 83.8199 0)
+		(property "Value" "47k"
+			(at 68.58 114.2999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4873,7 +4720,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 64.262 82.55 90)
+			(at 64.262 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4882,7 +4729,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/doc?20035"
-			(at 66.04 82.55 0)
+			(at 66.04 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4891,7 +4738,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 66.04 82.55 0)
+			(at 66.04 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4900,7 +4747,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 66.04 82.55 0)
+			(at 66.04 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4908,8 +4755,8 @@
 				(hide yes)
 			)
 		)
-		(property "MFRNO" "CRCW120615K0JNEA"
-			(at 66.04 82.55 0)
+		(property "MFRNO" "CRCW120647K0JNEA"
+			(at 66.04 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4917,8 +4764,8 @@
 				(hide yes)
 			)
 		)
-		(property "MOUSERNO" "71-CRCW1206J-15K-E3 "
-			(at 66.04 82.55 0)
+		(property "MOUSERNO" "71-CRCW1206J-47K-E3 "
+			(at 66.04 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4936,6 +4783,101 @@
 			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 80.01 109.22 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d949e0d2-b4bf-4c2f-9501-1052aa065ab7")
+		(property "Reference" "R5"
+			(at 80.01 102.87 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 80.01 105.41 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 80.01 110.998 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?20035"
+			(at 80.01 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 80.01 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 80.01 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFRNO" "CRCW120610K0JNEA"
+			(at 80.01 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MOUSERNO" "71-CRCW1206J-10K-E3 "
+			(at 80.01 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5d29f5b5-f121-4782-9f9c-305fe40be7a7")
+		)
+		(pin "2"
+			(uuid "fddb794a-5043-4100-aea2-b52b424f16e5")
+		)
+		(instances
+			(project "optical_adapter"
+				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -4999,7 +4941,7 @@
 			(uuid "c9d453b0-cd5f-41ce-8434-efb1de15c4fb")
 		)
 		(instances
-			(project ""
+			(project "optical_adapter"
 				(path "/eed9174b-005f-42ed-94b9-b0e600055621"
 					(reference "#PWR01")
 					(unit 1)
@@ -5313,7 +5255,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 91.44 82.55 0)
+		(at 95.25 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5322,7 +5264,7 @@
 		(fields_autoplaced yes)
 		(uuid "f824cbbc-a339-4731-886e-2d3c86f1aeac")
 		(property "Reference" "R6"
-			(at 93.98 81.2799 0)
+			(at 97.79 81.2799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5331,7 +5273,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 93.98 83.8199 0)
+			(at 97.79 83.8199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5340,7 +5282,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 89.662 82.55 90)
+			(at 93.472 82.55 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5349,7 +5291,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/doc?20035"
-			(at 91.44 82.55 0)
+			(at 95.25 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5358,7 +5300,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 91.44 82.55 0)
+			(at 95.25 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5367,7 +5309,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 91.44 82.55 0)
+			(at 95.25 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5376,7 +5318,7 @@
 			)
 		)
 		(property "MFRNO" "CRCW120610K0JNEA"
-			(at 91.44 82.55 0)
+			(at 95.25 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5385,7 +5327,7 @@
 			)
 		)
 		(property "MOUSERNO" "71-CRCW1206J-10K-E3 "
-			(at 91.44 82.55 0)
+			(at 95.25 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
