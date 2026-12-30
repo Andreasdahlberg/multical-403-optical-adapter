@@ -144,6 +144,7 @@
 	(net 13 "Net-(Q2-B)")
 	(net 14 "Net-(Q1-B)")
 	(net 15 "Net-(Q4-E)")
+	(net 16 "Net-(C2-Pad2)")
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "1bd75c75-e925-4487-9204-563797df1620")
@@ -748,14 +749,194 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(layer "F.Cu")
+		(uuid "541fcc6b-a5cc-4cd4-8100-4be626a71d13")
+		(at 138.231872 90.3 -90)
+		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "resistor handsolder")
+		(property "Reference" "R7"
+			(at 1.65 2.15 180)
+			(layer "F.SilkS")
+			(uuid "fe6d3735-c98d-4cf3-890d-e80af2970509")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1R"
+			(at 0 1.83 270)
+			(layer "F.Fab")
+			(uuid "3f571784-969e-4b95-bae7-a6ad9283e0a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "093240f8-ed52-4d1a-acdb-38a5aff47374")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cbf955d-a747-4702-aa7e-cc01fedd9033")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5e882ee-9a56-40fe-b021-179047089a73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFRNO" "CRCW12061R00JNEA"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6e8fdac-263f-480d-a3d6-86adadf7b84c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MOUSERNO" "71-CRCW1206J-1.0-E3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05c2a4c7-6ff0-4f23-bc14-bcde4f77dc2e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/5b640710-0fb0-44a7-b045-b2d2d57c702d")
+		(sheetname "/")
+		(sheetfile "optical_adapter.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -0.727064 0.91)
+			(end 0.727064 0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3c8ee754-6819-48ae-a3ab-19b164a934b7")
+		)
+		(fp_line
+			(start -0.727064 -0.91)
+			(end 0.727064 -0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "83f0e02f-65ed-461c-b6eb-2b07ab9dd259")
+		)
+		(fp_rect
+			(start -2.45 -1.13)
+			(end 2.45 1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "1211d65c-20dc-4243-bd06-da484050617f")
+		)
+		(fp_rect
+			(start -1.6 -0.8)
+			(end 1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "1be9881c-caa5-4fc0-8cb6-f66a56b2c65f")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(uuid "9c81ddb2-a069-4d72-82ea-cb405da0b8d2")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -1.55 0 270)
+			(size 1.3 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.192308)
+			(net 16 "Net-(C2-Pad2)")
+			(pintype "passive")
+			(uuid "b249bc27-4c0c-403b-acbf-8d9ca8d49908")
+		)
+		(pad "2" smd roundrect
+			(at 1.55 0 270)
+			(size 1.3 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.192308)
+			(net 4 "GND")
+			(pintype "passive")
+			(uuid "32dfd4c2-a5d1-4e29-b5fd-1506d9706eba")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_HandSolder"
 		(layer "F.Cu")
 		(uuid "5711d1f8-4472-4a89-81d5-e6384ef07916")
 		(at 141.229072 91.448246 90)
-		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
-		(tags "capacitor handsolder")
+		(descr "Tantalum Capacitor SMD Kemet-A (3216-18 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf), generated with kicad-footprint-generator")
+		(tags "capacitor tantalum")
 		(property "Reference" "C2"
-			(at -3.048 0 180)
+			(at 3.03 0 180)
 			(layer "F.SilkS")
 			(uuid "ab05fa70-ffe5-4e21-b47c-6d3f35bd99f9")
 			(effects
@@ -765,7 +946,7 @@
 				)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "22u"
 			(at 0 1.85 90)
 			(layer "F.Fab")
 			(uuid "c78a8c90-aae9-4fc5-9930-f42bf76bf193")
@@ -788,7 +969,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Polarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -813,7 +994,7 @@
 				)
 			)
 		)
-		(property "MFRNO" "TR3A106K010C1000"
+		(property "MFRNO" "TR3A226K010C1000"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -826,7 +1007,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "74-TR3A106K010C1000"
+		(property "MOUSERNO" "74-TR3A226K010C1000"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -839,57 +1020,106 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "CP_*")
 		(path "/709e192a-cf65-41a0-a158-1c163ff9b2a8")
 		(sheetname "/")
 		(sheetfile "optical_adapter.kicad_sch")
 		(attr smd)
 		(fp_line
-			(start -0.711252 -0.91)
-			(end 0.711252 -0.91)
+			(start 1.6 -0.955)
+			(end -2.495 -0.955)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "ef962677-5a0e-4b75-8d21-907859416756")
+			(uuid "3b315062-e9e7-4fe6-9903-9bcc9c7cb438")
 		)
 		(fp_line
-			(start -0.711252 0.91)
-			(end 0.711252 0.91)
+			(start -2.495 -0.955)
+			(end -2.495 0.955)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "d2dfa875-e91c-402c-b35a-1ce9aca0646d")
+			(uuid "31c7f068-8d10-496f-9672-774ef147297c")
+		)
+		(fp_line
+			(start -2.495 0.955)
+			(end 1.6 0.955)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "da4e0715-98f3-42a5-82e5-3fd41fba9bea")
 		)
 		(fp_rect
-			(start -2.48 -1.15)
-			(end 2.48 1.15)
+			(start -2.49 -1.05)
+			(end 2.49 1.05)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "f27ccc64-ea46-4dc7-b4f1-85a6167a895d")
+			(uuid "cfe33e89-22bc-480c-9c17-9a097c0f19c0")
 		)
-		(fp_rect
-			(start -1.6 -0.8)
+		(fp_line
+			(start 1.6 -0.8)
+			(end -1.2 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9b1691d8-676e-4c31-8042-7ce63eafb41f")
+		)
+		(fp_line
+			(start -1.2 -0.8)
+			(end -1.6 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "141045f7-2464-4bba-aab7-323ccc8ae02f")
+		)
+		(fp_line
+			(start -1.6 -0.4)
+			(end -1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3d1e60e9-82f2-43d5-b866-a1606bd5ecf1")
+		)
+		(fp_line
+			(start 1.6 0.8)
+			(end 1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a2c53187-8e7d-4808-9e46-0321f6cdfd3a")
+		)
+		(fp_line
+			(start -1.6 0.8)
 			(end 1.6 0.8)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(fill no)
 			(layer "F.Fab")
-			(uuid "6bd6d1e2-4c81-419b-a9f4-62fdd23cd171")
+			(uuid "357c3262-5e72-4fde-9fae-ad52e39e4507")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
 			(layer "F.Fab")
-			(uuid "d6cf43cc-d10c-4288-971a-be1fb67b93de")
+			(uuid "0298ab1b-1874-46fb-8d78-f4ed92f3e718")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -898,25 +1128,25 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.5625 0 90)
-			(size 1.325 1.8)
+			(at -1.44 0 90)
+			(size 1.59 1.39)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.188679)
+			(roundrect_rratio 0.179856)
 			(net 6 "+3V3")
 			(pintype "passive")
 			(uuid "45bc1032-0419-48bb-b106-67bcf5a50c5e")
 		)
 		(pad "2" smd roundrect
-			(at 1.5625 0 90)
-			(size 1.325 1.8)
+			(at 1.44 0 90)
+			(size 1.59 1.39)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.188679)
-			(net 4 "GND")
+			(roundrect_rratio 0.179856)
+			(net 16 "Net-(C2-Pad2)")
 			(pintype "passive")
 			(uuid "51c7b53f-49f5-42be-8c2d-740fc6626f9c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2009,14 +2239,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+	(footprint "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_HandSolder"
 		(layer "F.Cu")
 		(uuid "b7413488-e15a-4f4f-81b7-5f154197669b")
-		(at 138.231872 94.547046 90)
-		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
-		(tags "capacitor handsolder")
+		(at 138.231872 95.38 90)
+		(descr "Tantalum Capacitor SMD Kemet-A (3216-18 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf), generated with kicad-footprint-generator")
+		(tags "capacitor tantalum")
 		(property "Reference" "C1"
-			(at 0 -1.85 180)
+			(at 0 -2.05 180)
 			(layer "F.SilkS")
 			(uuid "fcd7df8a-266e-44bf-a371-61856e576dbf")
 			(effects
@@ -2049,7 +2279,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Polarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2100,57 +2330,106 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "CP_*")
 		(path "/614ea04f-cee6-4e8b-9d52-b965041cda18")
 		(sheetname "/")
 		(sheetfile "optical_adapter.kicad_sch")
 		(attr smd)
 		(fp_line
-			(start -0.711252 -0.91)
-			(end 0.711252 -0.91)
+			(start 1.6 -0.955)
+			(end -2.495 -0.955)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "6a0154f9-edac-4cbd-9066-823f54ef6e8a")
+			(uuid "7c65ace4-8ec4-4cdb-b6b9-a082b8ad555b")
 		)
 		(fp_line
-			(start -0.711252 0.91)
-			(end 0.711252 0.91)
+			(start -2.495 -0.955)
+			(end -2.495 0.955)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "d121e6e4-75c4-4239-b20f-02dd04bfebc9")
+			(uuid "96269b30-9489-4483-9e07-2c6f8c2505de")
+		)
+		(fp_line
+			(start -2.495 0.955)
+			(end 1.6 0.955)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fd982f52-d0e0-4959-8e55-d2bc9015fabc")
 		)
 		(fp_rect
-			(start -2.48 -1.15)
-			(end 2.48 1.15)
+			(start -2.49 -1.05)
+			(end 2.49 1.05)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "badce4a0-d87d-4ac0-8b80-1aaadd7b1218")
+			(uuid "1cee7aee-5203-42d6-9a3b-ea47732f27ee")
 		)
-		(fp_rect
-			(start -1.6 -0.8)
+		(fp_line
+			(start 1.6 -0.8)
+			(end -1.2 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2f523401-26c6-48a7-bdb5-25d068876eb4")
+		)
+		(fp_line
+			(start -1.2 -0.8)
+			(end -1.6 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d6f9c368-2fea-4099-89ea-97fef66b261b")
+		)
+		(fp_line
+			(start -1.6 -0.4)
+			(end -1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "40800a8b-f5f1-4fbe-b54a-f5fc93be8091")
+		)
+		(fp_line
+			(start 1.6 0.8)
+			(end 1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8137a4ed-3322-4cea-bcd1-90db50b424ed")
+		)
+		(fp_line
+			(start -1.6 0.8)
 			(end 1.6 0.8)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(fill no)
 			(layer "F.Fab")
-			(uuid "aeb0a8ae-eba4-4630-b9a3-ee0f6f15d511")
+			(uuid "f3a3e674-525e-4ed7-9644-ff8121acd10f")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
 			(layer "F.Fab")
-			(uuid "1e4e815c-feb4-4419-8762-c1fc178154cb")
+			(uuid "4be29bd7-c207-439b-8944-09bba1cbdd58")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -2159,25 +2438,25 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.5625 0 90)
-			(size 1.325 1.8)
+			(at -1.44 0 90)
+			(size 1.59 1.39)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.188679)
+			(roundrect_rratio 0.179856)
 			(net 5 "+5V")
 			(pintype "passive")
 			(uuid "8f365edf-8f21-48a9-81af-9067a9c8de9a")
 		)
 		(pad "2" smd roundrect
-			(at 1.5625 0 90)
-			(size 1.325 1.8)
+			(at 1.44 0 90)
+			(size 1.59 1.39)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.188679)
+			(roundrect_rratio 0.179856)
 			(net 4 "GND")
 			(pintype "passive")
 			(uuid "4a770b2d-aaac-447e-8288-76a875e0b9a1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2196,7 +2475,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R1"
-			(at -0.1016 1.7272 180)
+			(at 0.6 1.7272 180)
 			(layer "F.SilkS")
 			(uuid "206da499-627b-425c-8952-7383573958f4")
 			(effects
@@ -4508,6 +4787,30 @@
 		(layer "Edge.Cuts")
 		(uuid "20303d9d-fe42-4df8-ae1c-dc1d3752c0c3")
 	)
+	(gr_text "+"
+		(at 139.94 96.82 0)
+		(layer "F.SilkS")
+		(uuid "733a0425-db98-4d90-98f4-e078260af898")
+		(effects
+			(font
+				(size 0.95 0.95)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(gr_text "+"
+		(at 141.229072 94.84 0)
+		(layer "F.SilkS")
+		(uuid "35812a6b-7fa4-44dc-847f-b95de9503e82")
+		(effects
+			(font
+				(size 0.95 0.95)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
 	(gr_text "https://github.com/Andreasdahlberg/multical-403-optical-adapter"
 		(at 148.4884 107.0356 0)
 		(layer "B.SilkS")
@@ -4596,14 +4899,6 @@
 		(uuid "5012a99d-59aa-4a2d-beef-39ab633c416d")
 	)
 	(segment
-		(start 141.229072 89.885746)
-		(end 139.679454 89.885746)
-		(width 0.254)
-		(layer "F.Cu")
-		(net 4)
-		(uuid "68211112-21e2-4673-93ca-6f9e8db9c51d")
-	)
-	(segment
 		(start 131.3688 99.2912)
 		(end 131.318 99.2404)
 		(width 0.254)
@@ -4612,20 +4907,12 @@
 		(uuid "6bcea31c-d392-4612-be12-f6e863e80598")
 	)
 	(segment
-		(start 138.231872 92.984546)
-		(end 138.231872 91.699072)
-		(width 0.254)
+		(start 138.231872 93.94)
+		(end 136.9 93.94)
+		(width 0.5)
 		(layer "F.Cu")
 		(net 4)
-		(uuid "6d1c066f-e98c-48ba-81a2-81183004c8f1")
-	)
-	(segment
-		(start 138.231872 91.699072)
-		(end 138.2268 91.694)
-		(width 0.254)
-		(layer "F.Cu")
-		(net 4)
-		(uuid "727f8556-145a-4bb0-a82c-b79f73ddea4f")
+		(uuid "75f93860-c64b-4a12-9ec8-3a8bac84c9f1")
 	)
 	(segment
 		(start 143.769072 97.645846)
@@ -4660,12 +4947,20 @@
 		(uuid "d9170285-f6ac-407a-9d66-55873c7b5e2f")
 	)
 	(segment
-		(start 139.679454 89.885746)
-		(end 139.6492 89.916)
-		(width 0.254)
+		(start 138.231872 91.85)
+		(end 138.231872 93.94)
+		(width 0.5)
 		(layer "F.Cu")
 		(net 4)
-		(uuid "f267b509-0a39-418e-8b3f-e4f8f404167a")
+		(uuid "e358dacc-529a-4bbc-a544-074a35dd7761")
+	)
+	(segment
+		(start 139.6492 91.85)
+		(end 138.231872 91.85)
+		(width 0.5)
+		(layer "F.Cu")
+		(net 4)
+		(uuid "f439616c-9033-4b8b-b68e-971f6d9efe95")
 	)
 	(via
 		(at 131.3688 100.838)
@@ -4686,7 +4981,7 @@
 		(uuid "598bb5d4-3b66-4849-b4ff-104eb6ff0cfc")
 	)
 	(via
-		(at 139.6492 89.916)
+		(at 139.6492 91.85)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -4722,7 +5017,7 @@
 		(uuid "86990f6b-9a0b-4f9e-91c4-fe68f0dd89e2")
 	)
 	(via
-		(at 138.2268 91.694)
+		(at 136.9 93.94)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -4745,6 +5040,14 @@
 		(layer "F.Cu")
 		(net 5)
 		(uuid "1ca441d4-229c-4c9e-b0cb-35baae7eb9f0")
+	)
+	(segment
+		(start 138.231872 96.109546)
+		(end 138.231872 96.82)
+		(width 0.5)
+		(layer "F.Cu")
+		(net 5)
+		(uuid "69d0dd48-6ef7-4196-95b6-b885653f456f")
 	)
 	(segment
 		(start 130.9624 90.0176)
@@ -5239,6 +5542,22 @@
 		(layer "F.Cu")
 		(net 15)
 		(uuid "d72122f7-ded2-4ae7-94de-beface26ee0b")
+	)
+	(segment
+		(start 139.970826 88.75)
+		(end 141.229072 90.008246)
+		(width 0.5)
+		(layer "F.Cu")
+		(net 16)
+		(uuid "3d4fa41d-6dbc-4a52-ba0e-000544e15481")
+	)
+	(segment
+		(start 138.231872 88.75)
+		(end 139.970826 88.75)
+		(width 0.5)
+		(layer "F.Cu")
+		(net 16)
+		(uuid "8b6c4721-bc0a-4332-860b-c4b0d29a4e5c")
 	)
 	(zone
 		(net 4)
