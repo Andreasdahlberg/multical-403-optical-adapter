@@ -1,4 +1,4 @@
-(footprint "kingbright_heli_r"
+(footprint "Kingbright_APTR3216F3C"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -15,7 +15,7 @@
 			)
 		)
 	)
-	(property "Value" "kingbright_heli_r"
+	(property "Value" "Kingbright_APTR3216F3C"
 		(at 2.54 5.08 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -174,4 +174,15 @@
 		(uuid "1613e9e3-cb37-4adf-9d39-680609a14dca")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/footprints.3dshapes/APTR3216F3C.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
