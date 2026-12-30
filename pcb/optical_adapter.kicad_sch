@@ -5149,7 +5149,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 59.69 45.72 270)
+		(at 59.69 45.72 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5158,21 +5158,21 @@
 		(fields_autoplaced yes)
 		(uuid "f27fe873-163b-4b65-8135-a27a80e92882")
 		(property "Reference" "D4"
-			(at 62.23 42.8624 90)
+			(at 63.5 46.0374 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 62.23 45.4024 90)
+			(at 63.5 48.5774 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
