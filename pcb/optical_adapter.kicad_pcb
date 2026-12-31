@@ -223,7 +223,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "71-CRCW1206J-10K-E3 "
+		(property "MOUSERNO" "71-CRCW1206J-10K-E3"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -416,7 +416,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "710-150120GS75000 "
+		(property "MOUSERNO" "710-150120GS75000"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -586,7 +586,7 @@
 				)
 			)
 		)
-		(property "Value" "47K"
+		(property "Value" "47k"
 			(at 0 1.83 0)
 			(layer "F.Fab")
 			(uuid "02cea196-ad3e-4728-bbb2-90cbc7f348b3")
@@ -647,7 +647,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "71-CRCW1206J-47K-E3 "
+		(property "MOUSERNO" "71-CRCW1206J-47K-E3"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1360,7 +1360,7 @@
 				)
 			)
 		)
-		(property "MFRNO" "LM1117MP-3.3/NOPB "
+		(property "MFRNO" "LM1117MP-3.3/NOPB"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1373,7 +1373,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "926-LM1117MP-3.3NOPB "
+		(property "MOUSERNO" "926-LM1117MP-3.3NOPB"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1675,7 +1675,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "71-CRCW1206J-10K-E3 "
+		(property "MOUSERNO" "71-CRCW1206J-10K-E3"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1859,7 +1859,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5K"
+		(property "Value" "1.5k"
 			(at 0 1.83 0)
 			(layer "F.Fab")
 			(uuid "5d3a307a-072a-4763-91df-d63a836e666a")
@@ -2113,7 +2113,7 @@
 				)
 			)
 		)
-		(property "MFRNO" "BC857CLT1G "
+		(property "MFRNO" "BC857CLT1G"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2126,7 +2126,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "863-BC857CLT1G "
+		(property "MOUSERNO" "863-BC857CLT1G"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2759,7 +2759,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "71-CRCW1206J-100-E3 "
+		(property "MOUSERNO" "71-CRCW1206J-100-E3"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3020,7 +3020,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "604-APTR3216F3C "
+		(property "MOUSERNO" "604-APTR3216F3C"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3447,7 +3447,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "863-BC847CLT1G "
+		(property "MOUSERNO" "863-BC847CLT1G"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3851,7 +3851,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "863-BC847CLT1G "
+		(property "MOUSERNO" "863-BC847CLT1G"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4530,7 +4530,7 @@
 				)
 			)
 		)
-		(property "MOUSERNO" "71-CRCW1206J-47K-E3 "
+		(property "MOUSERNO" "71-CRCW1206J-47K-E3"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4702,7 +4702,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MFRNO" "68001-406HLF "
+		(property "MFRNO" "68001-406HLF"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -4716,7 +4716,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MOUSERNO" "649-68001-406HLF "
+		(property "MOUSERNO" "649-68001-406HLF"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
